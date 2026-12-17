@@ -9,8 +9,6 @@ https://github.com/user-attachments/assets/bd76e15a-2fa7-43fd-a300-cb0ef1807be0
 
 A real-time, webcam-based eye-tracking and hands-free selection interface built in Python. Designed to overcome low-contrast tracking issues on dark irises using standard consumer webcams (with upcoming support for infrared Windows Hello cameras), this project replaces bounding-box pupil ratios with a canthus-anchored coordinate basis, sub-pixel intensity-weighted pupil centroids, stereo vergence decomposition, and timed Eye Aspect Ratio (EAR) blink clicking.
 
-> **Demo Video:** *(Drag and drop your `.mp4` screen recording here in GitHub's README editor to embed a playable video)*
-
 
 ---
 
