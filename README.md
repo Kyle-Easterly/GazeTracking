@@ -1,3 +1,7 @@
+
+
+Uploading Demo.mp4…
+
 # Stereo Canthus-Cross Eye Tracker & Blink-Click Grid
 
 A real-time, webcam-based eye-tracking and hands-free selection interface built in Python. Designed to overcome low-contrast tracking issues on dark irises using standard consumer webcams (with upcoming support for infrared Windows Hello cameras), this project replaces bounding-box pupil ratios with a canthus-anchored coordinate basis, sub-pixel intensity-weighted pupil centroids, stereo vergence decomposition, and timed Eye Aspect Ratio (EAR) blink clicking.
